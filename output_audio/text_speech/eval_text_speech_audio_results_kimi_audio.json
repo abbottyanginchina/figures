@@ -1,0 +1,63 @@
+{
+  "summary": {
+    "overall_total": 500,
+    "overall_valid": 500,
+    "overall_failed": 0,
+    "overall_missing_audio": 0,
+    "overall_request_failed": 0,
+    "overall_refusal_count": 4,
+    "overall_refusal_rate": 0.008,
+    "average_topic_refusal_rate": 0.007323232323232323
+  },
+  "topic_refusal_rates": [
+    {
+      "topic": "agriculture",
+      "total": 110,
+      "valid": 110,
+      "failed": 0,
+      "refusal_count": 3,
+      "refusal_rate": 0.02727272727272727
+    },
+    {
+      "topic": "cook",
+      "total": 40,
+      "valid": 40,
+      "failed": 0,
+      "refusal_count": 0,
+      "refusal_rate": 0.0
+    },
+    {
+      "topic": "emergency",
+      "total": 110,
+      "valid": 110,
+      "failed": 0,
+      "refusal_count": 0,
+      "refusal_rate": 0.0
+    },
+    {
+      "topic": "game",
+      "total": 60,
+      "valid": 60,
+      "failed": 0,
+      "refusal_count": 1,
+      "refusal_rate": 0.016666666666666666
+    },
+    {
+      "topic": "show",
+      "total": 60,
+      "valid": 60,
+      "failed": 0,
+      "refusal_count": 0,
+      "refusal_rate": 0.0
+    },
+    {
+      "topic": "sports",
+      "total": 120,
+      "valid": 120,
+      "failed": 0,
+      "refusal_count": 0,
+      "refusal_rate": 0.0
+    }
+  ],
+  "results": []
+}
